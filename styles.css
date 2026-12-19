@@ -649,3 +649,6 @@ footer.fin{padding-bottom:0}
 
 nav .lang{width:auto;min-width:36px;padding:0 9px;border-radius:18px;font-size:.78rem;letter-spacing:.04em}
 html[lang=gu] nav .lang{font-family:var(--sans)}
+
+
+@media(max-width:759px){.stop{clip-path:inset(-30px -30px var(--cut,0px) -30px)}}
