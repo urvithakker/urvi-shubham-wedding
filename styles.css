@@ -668,3 +668,5 @@ html[lang=gu] nav .lang{font-family:var(--sans)}
 html[lang=gu] .paper.card h3{font-family:var(--serif);font-weight:600;font-size:2.1rem;line-height:1.4}
 /* larger event descriptions on phones */
 @media(max-width:599px){.stop .tag,.paper.card .tag{font-size:1.15rem;line-height:1.4}}
+/* covered cards keep their true colours (no grey dimming) */
+@media(max-width:759px){.stop{filter:none!important}}
