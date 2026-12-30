@@ -666,3 +666,5 @@ html[lang=gu] nav .lang{font-family:var(--sans)}
 /* script event titles */
 .paper.card h3{font-family:'Great Vibes',var(--script);font-weight:400;font-size:clamp(2.3rem,10.8vw,3.3rem);line-height:1.12;letter-spacing:0}
 html[lang=gu] .paper.card h3{font-family:var(--serif);font-weight:600;font-size:2.1rem;line-height:1.4}
+/* larger event descriptions on phones */
+@media(max-width:599px){.stop .tag,.paper.card .tag{font-size:1.15rem;line-height:1.4}}
