@@ -652,3 +652,5 @@ html[lang=gu] nav .lang{font-family:var(--sans)}
 
 
 @media(max-width:759px){.stop{clip-path:inset(-30px -30px var(--cut,0px) -30px)}}
+
+.kin .paw{color:var(--gold);vertical-align:-3px;margin-right:8px}
