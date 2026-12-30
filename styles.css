@@ -654,3 +654,12 @@ html[lang=gu] nav .lang{font-family:var(--sans)}
 @media(max-width:759px){.stop{clip-path:inset(-30px -30px var(--cut,0px) -30px)}}
 
 .kin .paw{color:var(--gold);vertical-align:-3px;margin-right:8px}
+
+.tag{text-wrap:balance}
+.stop .at,.place strong,.place{text-wrap:balance}
+
+
+/* Family: softer dividers, none between name and first block */
+.kin{border-top:1px solid rgba(181,138,69,.32)}
+.pname+.kin,.plabel+.kin{border-top:0;padding-top:8px}
+.kin p{text-wrap:balance}
